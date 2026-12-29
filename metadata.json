@@ -1,0 +1,6 @@
+{
+  "name": "Battle Arena: Friends Forever",
+  "description": "Real-time 3D online multiplayer first-person shooter for Android and iPhone with private 6-character rooms, WhatsApp invites, server-authoritative combat, Auto-Shoot, and a 3D Weapon Shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
